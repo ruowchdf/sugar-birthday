@@ -1,0 +1,13 @@
+# Local-only exports. Never commit chat exports.
+exports/
+security.json
+*.token
+.env
+*.tmp
+
+__pycache__/
+qce/
+qce-runtime/
+qce-windows.zip
+build_*.py
+filter_chat.py

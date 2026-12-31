@@ -1,0 +1,217 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="600" height="490" viewBox="0 0 600 490">
+  <title>十九岁的草莓奶油蛋糕</title>
+  <defs>
+    <linearGradient id="china">
+      <stop stop-color="#7476bc"/><stop offset=".09" stop-color="#bebff5"/><stop offset=".29" stop-color="#fffbff"/><stop offset=".55" stop-color="#e8dafa"/><stop offset=".74" stop-color="#bbabeb"/><stop offset=".95" stop-color="#817dcb"/><stop offset="1" stop-color="#e6e7ff"/>
+    </linearGradient>
+    <radialGradient id="dish">
+      <stop stop-color="#8a64ae"/><stop offset=".72" stop-color="#ae83c1"/><stop offset=".88" stop-color="#efdcff"/><stop offset=".96" stop-color="#fef9ff"/><stop offset="1" stop-color="#dedcff"/>
+    </radialGradient>
+    <linearGradient id="gold" x1=".14" y1=".07" x2=".76" y2=".95">
+      <stop stop-color="#ffcb65"/><stop offset=".21" stop-color="#fff9c6"/><stop offset=".4" stop-color="#ffdb75"/><stop offset=".64" stop-color="#ffb643"/><stop offset=".83" stop-color="#ffe497"/><stop offset="1" stop-color="#f79f47"/>
+    </linearGradient>
+    <radialGradient id="gilt" cx=".32" cy=".2" r=".8">
+      <stop stop-color="#fff"/><stop offset=".19" stop-color="#fffbc2"/><stop offset=".5" stop-color="#ffd983"/><stop offset=".82" stop-color="#ee995b"/><stop offset="1" stop-color="#b85d65"/>
+    </radialGradient>
+    <radialGradient id="pearl" cx=".32" cy=".21" r=".8">
+      <stop stop-color="#fff"/><stop offset=".48" stop-color="#fff9ec"/><stop offset=".77" stop-color="#fbd5de"/><stop offset="1" stop-color="#bd84b5"/>
+    </radialGradient>
+    <linearGradient id="side">
+      <stop stop-color="#c093d6"/><stop offset=".06" stop-color="#ffaec5"/><stop offset=".19" stop-color="#ffdbd7"/><stop offset=".39" stop-color="#ffe6dc"/><stop offset=".66" stop-color="#fcb3cf"/><stop offset=".9" stop-color="#d186c0"/><stop offset=".975" stop-color="#aa84c9"/><stop offset="1" stop-color="#ffcfe7"/>
+    </linearGradient>
+    <linearGradient id="lavender" x2="0" y2="1">
+      <stop stop-color="#ea6593" stop-opacity=".18"/><stop offset=".47" stop-color="#ffb0d5" stop-opacity="0"/><stop offset=".79" stop-color="#9375df" stop-opacity=".42"/><stop offset="1" stop-color="#8461ba" stop-opacity=".68"/>
+    </linearGradient>
+    <linearGradient id="ice">
+      <stop stop-color="#f4b7d7"/><stop offset=".09" stop-color="#ffefe0"/><stop offset=".4" stop-color="#fffcf0"/><stop offset=".7" stop-color="#ffe7e4"/><stop offset=".92" stop-color="#edb5d6"/><stop offset="1" stop-color="#d9b9ed"/>
+    </linearGradient>
+    <radialGradient id="milk" cx=".33" cy=".2" r=".87">
+      <stop stop-color="#fffefa"/><stop offset=".53" stop-color="#fff6e7"/><stop offset=".84" stop-color="#ffd7d8"/><stop offset="1" stop-color="#ecabcb"/>
+    </radialGradient>
+    <linearGradient id="satin">
+      <stop stop-color="#ac5799"/><stop offset=".09" stop-color="#ea6c9a"/><stop offset=".2" stop-color="#ffb4ba"/><stop offset=".34" stop-color="#ff8ca5"/><stop offset=".58" stop-color="#f56f9e"/><stop offset=".78" stop-color="#db4f89"/><stop offset=".94" stop-color="#a84388"/><stop offset="1" stop-color="#fc93be"/>
+    </linearGradient>
+    <linearGradient id="fold" x1=".17" y1=".05" x2=".61" y2="1">
+      <stop stop-color="#ffe0cf"/><stop offset=".14" stop-color="#ff9cae"/><stop offset=".41" stop-color="#ff7698"/><stop offset=".68" stop-color="#e63971"/><stop offset=".9" stop-color="#a53468"/><stop offset="1" stop-color="#f66e98"/>
+    </linearGradient>
+    <radialGradient id="fruit" cx=".29" cy=".24" r=".82">
+      <stop stop-color="#ffb394"/><stop offset=".32" stop-color="#ff6564"/><stop offset=".66" stop-color="#fe3653"/><stop offset=".89" stop-color="#d11747"/><stop offset="1" stop-color="#aa2050"/>
+    </radialGradient>
+    <linearGradient id="pistachio" x2="0" y2="1">
+      <stop stop-color="#b6f594"/><stop offset=".5" stop-color="#63c889"/><stop offset="1" stop-color="#2d8582"/>
+    </linearGradient>
+    <radialGradient id="blue" cx=".32" cy=".26" r=".74">
+      <stop stop-color="#a4cbff"/><stop offset=".46" stop-color="#6861ab"/><stop offset=".87" stop-color="#39366e"/><stop offset="1" stop-color="#87538b"/>
+    </radialGradient>
+    <radialGradient id="shade">
+      <stop stop-color="#63266e" stop-opacity=".68"/><stop offset=".62" stop-color="#773877" stop-opacity=".33"/><stop offset="1" stop-color="#5b2f76" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blush">
+      <stop stop-color="#ff87a3"/><stop offset="1" stop-color="#ffa2a5" stop-opacity="0"/>
+    </radialGradient>
+    <path id="glint" d="M0-12C1-2 2-1 8 0 2 1 1 2 0 12-1 2-2 1-8 0-2-1-1-2 0-12" fill="#fffde4"/>
+    <g id="star">
+      <path d="M-2-13Q0-17 2-13L5-6 13-5Q17-4 14-1L8 5 9 12Q9 16 6 14L0 11-6 14Q-9 16-9 12L-8 5-14-1Q-17-4-13-5L-5-6Z" fill="#db754b" transform="translate(.6 1.3)"/>
+      <path d="M-2-13Q0-17 2-13L5-6 13-5Q17-4 14-1L8 5 9 12Q9 16 6 14L0 11-6 14Q-9 16-9 12L-8 5-14-1Q-17-4-13-5L-5-6Z" fill="url(#gold)" stroke="#ffefbb" stroke-width=".8"/>
+      <path d="M-12-3-4-4-1-11" stroke="white" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+    </g>
+    <circle id="ball" r="5" fill="url(#gilt)"/>
+    <circle id="bead" r="5" fill="url(#pearl)"/>
+    <g id="berry">
+      <ellipse rx="35" ry="9" fill="url(#shade)"/>
+      <path d="M-20-4L-36-3Q-31-12-19-12L-31-18Q-18-24-9-12L11-13Q19-22 31-17L22-11Q32-10 36-1Z" fill="url(#pistachio)"/>
+      <path d="M0-58C-11-57-24-35-26-24-31-5-16-1-1 0 24 1 31-11 24-29 19-42 10-58 0-58" fill="url(#fruit)" stroke="#ffa394" stroke-width="1.1"/>
+      <path d="M-22-31Q-10-56 0-56 8-56 17-42-1-59-22-31" fill="#ffdfb5" opacity=".7"/>
+      <g fill="#ffdc99" stroke="#cb2e42" stroke-width=".4">
+        <ellipse cx="0" cy="-47" rx="1.3" ry="2.4"/><ellipse cx="-9" cy="-39" rx="1.4" ry="2.3"/><ellipse cx="9" cy="-39" rx="1.4" ry="2.3"/>
+        <ellipse cx="-16" cy="-30" rx="1.25" ry="2.3"/><ellipse cx="-1" cy="-30" rx="1.5" ry="2.4"/><ellipse cx="15" cy="-30" rx="1.25" ry="2.3"/>
+        <ellipse cx="-21" cy="-21" rx="1" ry="2.2"/><ellipse cx="-9" cy="-20" rx="1.5" ry="2.3"/><ellipse cx="8" cy="-20" rx="1.5" ry="2.3"/><ellipse cx="21" cy="-21" rx="1" ry="2.2"/>
+        <ellipse cx="-15" cy="-11" rx="1.2" ry="2"/><ellipse cx="0" cy="-10" rx="1.45" ry="2.1"/><ellipse cx="15" cy="-11" rx="1.2" ry="2"/>
+      </g>
+      <path d="M-18-36Q-14-44-8-48" fill="none" stroke="#fffbd5" stroke-width="3.5" stroke-linecap="round" opacity=".74"/>
+      <circle cx="-20" cy="-31" r="1.8" fill="#fff9da"/>
+    </g>
+    <g id="blueberry">
+      <circle r="12" fill="url(#blue)"/>
+      <path d="M-6-6-3-7-1-10 0-8 4-7 1-5 0-3-2-5Z" fill="#574781"/>
+      <path d="M-9-3Q-8-7-6-7" stroke="#d0eeff" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+    </g>
+    <g id="cream">
+      <ellipse rx="32" ry="8" fill="url(#shade)"/>
+      <path d="M-26-4Q-34-11-23-20C-24-36 0-31-4-51 7-49 9-42 10-38 20-35 25-27 23-21 35-13 32-5 22-3 16 2 12 2 8 0-1 5-11 2-16-1Q-23 0-26-4" fill="url(#milk)"/>
+      <path d="M-26-5C-29-20 8-24-3-49 6-45 9-32 3-25-6-12-21-16-26-5M-16-1C-22-12 13-17 10-38 20-25 14-19 0-11Q-14-5-16-1M8 0C9-9 24-8 23-21 32-10 14-5 8 0" fill="#e69cba" opacity=".44"/>
+      <path d="M-22-20C-18-33 4-35-4-51 13-31-10-31-22-20M-12-3C-3-13 20-16 14-32 28-14 6-14-12-3" fill="white"/>
+    </g>
+    <g id="shell">
+      <ellipse cx="2" cy="5" rx="23" ry="7" fill="url(#shade)"/>
+      <path d="M-17 4Q-23-2-16-7-14-15-5-14 3-17 10-11 20-7 21 1 15 9 5 8-8 13-17 4" fill="url(#milk)"/>
+      <path d="M-17 3Q-13-9 4-13-9-8-10 7M-2 8Q-2-6 12-9 2-3 4 8" fill="#f1b4cb"/>
+      <path d="M-8 1Q-5-7 6-11M-16-3Q-15-10-8-11" fill="none" stroke="white" stroke-width="2.6" stroke-linecap="round"/>
+    </g>
+    <g id="bunny">
+      <path d="M-28-13C-52-54-31-82-18-56L-8-17M5-16C2-69 31-91 30-50L22-12" fill="url(#milk)" stroke="#ffe8e8" stroke-width="1.6"/>
+      <path d="M-25-20C-38-51-31-72-22-47L-15-23M12-23C10-52 27-79 24-49L18-21" fill="#ffb6bd"/>
+      <path d="M-36 4C-36-15-19-28-1-28 21-28 38-16 39 3 41 34-33 36-36 4" fill="url(#milk)"/>
+      <ellipse cx="-20" cy="9" rx="10" ry="6" fill="url(#blush)"/>
+      <ellipse cx="23" cy="9" rx="10" ry="6" fill="url(#blush)"/>
+      <g fill="#5c334b"><ellipse cx="-11" cy="1" rx="3.4" ry="4.7"/><ellipse cx="15" cy="1" rx="3.4" ry="4.7"/></g>
+      <circle cx="-12" cy="-.2" r="1.3" fill="white"/><circle cx="14" cy="-.2" r="1.3" fill="white"/>
+      <path d="M-4 7Q-2 11 2 6 5 11 8 7" fill="none" stroke="#6b324f" stroke-width="1.8" stroke-linecap="round"/>
+      <path d="M-1 4Q2 2 5 4L2 7Z" fill="#c95975"/>
+      <ellipse cx="-22" cy="23" rx="10" ry="8" fill="url(#milk)"/><ellipse cx="23" cy="23" rx="10" ry="8" fill="url(#milk)"/>
+      <use xlink:href="#star" transform="translate(-24 -19) rotate(-16) scale(.55)"/>
+    </g>
+    <path id="one" d="M216 91 241 72Q245 69 251 69H257Q266 69 266 78V159H277Q285 159 285 167V176Q285 184 277 184H222Q214 184 214 176V167Q214 159 222 159H238V106L230 112Q222 118 217 111L213 105Q208 97 216 91Z"/>
+    <path id="nine" fill-rule="evenodd" d="M369 146 345 180Q340 186 333 184L322 180Q312 177 319 167L336 144C310 144 295 128 295 106 295 83 314 68 338 68 367 68 382 85 382 109 382 123 375 137 369 146ZM338 93C318 93 317 121 338 121 359 121 359 93 338 93Z"/>
+    <g id="numbers"><use xlink:href="#one"/><use xlink:href="#nine"/></g>
+    <path id="drips" d="M92 219A208 59 0 0 1 508 219V245Q508 263 501 264C490 267 501 240 490 245S486 283 473 286 468 264 455 268 450 306 433 310 418 286 404 290 407 325 387 330 369 310 362 304C347 293 339 309 339 321 339 345 315 347 315 322 316 303 285 298 283 320 280 349 256 345 256 320 256 299 236 296 233 312 229 333 209 331 208 308 207 288 190 283 185 294 179 310 160 304 160 287 161 265 143 262 141 277 139 294 124 286 124 268 125 244 111 238 110 254 107 276 92 264 92 245Z"/>
+    <g id="loop">
+      <path d="M-6-5C-38-39-67-47-68-21S-64 17-50 21Q-30 25-6 9Z" fill="url(#fold)" stroke="#ffb9be" stroke-width="1.7"/>
+      <path d="M-7 4Q-57-15-58 11C-55 25-22 15-7 4" fill="#a73062"/>
+      <path d="M-10 1Q-29-14-51-13-27-10-10 1M-63-15Q-67-42-38-25-65-36-63-15" fill="#ffe1d4"/>
+      <path d="M-9 5Q-31 25-58 12-40 29-9 5" fill="#ffadc0"/>
+    </g>
+    <g id="bow">
+      <path d="M-6 0Q-27 40-77 32L-63 49-77 61Q-26 62 1 15 11 56 60 63L51 46 70 36Q28 38 8 0Z" fill="url(#fold)" stroke="#ffb3bb" stroke-width="1.5"/>
+      <path d="M-8 1Q-27 41-72 35M8 2Q26 38 60 39" fill="none" stroke="#ffd9cc" stroke-width="2"/>
+      <use xlink:href="#loop"/><use xlink:href="#loop" transform="scale(-1 1)"/>
+      <rect x="-14" y="-14" width="28" height="33" rx="11" fill="url(#satin)" stroke="#ffb9be" stroke-width="1.4"/>
+      <use xlink:href="#star" transform="translate(0 1) scale(.71)"/>
+    </g>
+  </defs>
+
+  <!-- Gilt porcelain and the ombré cake -->
+  <ellipse cx="300" cy="429" rx="268" ry="54" fill="url(#shade)" opacity=".67"/>
+  <path d="M60 390V398C60 431 167 465 300 465S540 431 540 398V390Z" fill="url(#china)" stroke="#ece5ff" stroke-width="1.8"/>
+  <ellipse cx="300" cy="389" rx="241" ry="65" fill="url(#dish)" stroke="url(#gold)" stroke-width="4"/>
+  <ellipse cx="300" cy="388" rx="232" ry="59" fill="none" stroke="#f1b67b" stroke-width="1.5"/>
+  <ellipse cx="300" cy="375" rx="230" ry="67" fill="url(#shade)"/>
+  <path id="cake" d="M92 219H508V358A208 59 0 0 1 92 358Z" fill="url(#side)"/>
+  <path d="M92 219H508V358A208 59 0 0 1 92 358Z" fill="url(#lavender)"/>
+  <use xlink:href="#drips" fill="#bf5788" opacity=".32" transform="translate(0 6)"/>
+  <use xlink:href="#drips" fill="url(#ice)" stroke="#ffe5da" stroke-width="1.6"/>
+  <ellipse cx="300" cy="219" rx="207" ry="58.5" fill="url(#milk)"/>
+  <path d="M95 231C115 299 484 300 506 231M164 282Q163 294 169 297M213 307Q213 317 219 318M261 319Q261 333 267 333M320 322Q319 334 326 335M372 312Q373 324 380 323M425 295Q425 304 431 304" fill="none" stroke="white" stroke-width="4" opacity=".72" stroke-linecap="round"/>
+
+  <!-- Frosting shells, ribbon and little edible stars -->
+  <g id="leftBorder">
+    <use xlink:href="#shell" transform="translate(95 359) rotate(65) scale(.63 1)"/>
+    <use xlink:href="#shell" transform="translate(106 376) rotate(46) scale(.77 1)"/>
+    <use xlink:href="#shell" transform="translate(125 388) rotate(28) scale(.88 1)"/>
+    <use xlink:href="#shell" transform="translate(152 399) rotate(17)"/>
+    <use xlink:href="#shell" transform="translate(186 408) rotate(11)"/>
+    <use xlink:href="#shell" transform="translate(222 414) rotate(8)"/>
+    <use xlink:href="#shell" transform="translate(260 418) rotate(4)"/>
+  </g>
+  <use xlink:href="#leftBorder" transform="translate(600 0) scale(-1 1)"/>
+  <use xlink:href="#shell" transform="translate(300 419) scale(1.14 1)"/>
+  <path d="M91 303A209 58 0 0 0 509 303V334A209 58 0 0 1 91 334Z" fill="url(#satin)" stroke="#fee0cc" stroke-width="1.6"/>
+  <path d="M92 310A208 58 0 0 0 508 310M92 328A208 58 0 0 0 508 328" stroke="#ffdfba" stroke-width="1.7" fill="none" stroke-dasharray="2 4" stroke-linecap="round"/>
+  <g id="trim">
+    <path d="M98 275Q117 325 159 309 192 364 244 333 259 365 300 376" stroke="#fff0b9" stroke-width="2" fill="none"/>
+    <use xlink:href="#star" transform="translate(159 310) rotate(-10) scale(.72)"/>
+    <use xlink:href="#ball" transform="translate(243 333) scale(.8)"/>
+    <use xlink:href="#bead" x="122" y="306"/><use xlink:href="#bead" x="179" y="332"/><use xlink:href="#ball" x="201" y="342"/><use xlink:href="#bead" x="222" y="342"/>
+    <use xlink:href="#ball" x="134" y="293"/><use xlink:href="#bead" x="245" y="391"/>
+    <use xlink:href="#star" transform="translate(188 320) rotate(12) scale(.4)"/>
+    <use xlink:href="#glint" transform="translate(146 352) scale(.85)"/>
+    <use xlink:href="#glint" transform="translate(224 372) scale(.5)"/>
+    <use xlink:href="#glint" transform="translate(108 289) scale(.58)"/>
+  </g>
+  <use xlink:href="#trim" transform="translate(600 0) scale(-1 1)"/>
+  <ellipse cx="302" cy="390" rx="95" ry="42" fill="url(#shade)" opacity=".75"/>
+  <use xlink:href="#bow" transform="translate(300 374) rotate(-3) scale(1.06)"/>
+
+  <!-- Chocolate rabbit and the sugar-star toppers -->
+  <ellipse cx="293" cy="212" rx="207" ry="54" fill="url(#shade)" opacity=".21"/>
+  <ellipse cx="250" cy="205" rx="31" ry="6" fill="url(#shade)" opacity=".64"/>
+  <ellipse cx="333" cy="205" rx="31" ry="6" fill="url(#shade)" opacity=".64"/>
+  <use xlink:href="#ball" transform="translate(274 201) scale(.58)"/>
+  <use xlink:href="#bead" transform="translate(265 210) scale(.71)"/>
+  <use xlink:href="#ball" transform="translate(363 197) scale(.84)"/>
+  <use xlink:href="#bead" transform="translate(374 202) scale(.74)"/>
+  <g stroke-width="2.7" stroke-linecap="round">
+    <path stroke="#ff85a3" d="M223 201l5 3m55-12 4-3m64 13 3-4m-33 13 5 1"/>
+    <path stroke="#f8bf62" d="M229 189l5-1m67 7 4 3m30 14-4 2"/>
+    <path stroke="#bd9aeb" d="M262 197l3 2m50-9 4 1m22 16 5-1"/>
+  </g>
+  <use xlink:href="#cream" transform="translate(133 196) scale(.81)"/>
+  <use xlink:href="#cream" transform="translate(300 177) scale(.67)"/>
+  <use xlink:href="#cream" transform="translate(441 197) scale(.93)"/>
+  <g stroke="#ffcd84" stroke-width="4" stroke-linecap="round">
+    <path d="M411 196 426 110M427 194 465 144"/>
+  </g>
+  <use xlink:href="#star" transform="translate(426 109) rotate(13) scale(1.68)"/>
+  <use xlink:href="#star" transform="translate(468 140) rotate(-8) scale(.95)"/>
+  <use xlink:href="#bow" transform="translate(417 155) rotate(12) scale(.37)"/>
+  <use xlink:href="#bunny" transform="translate(165 171) rotate(-9) scale(1.16)"/>
+
+  <!-- Wick tips at (252,54) and (340,54) -->
+  <g stroke="#784653" stroke-width="4" stroke-linecap="round"><path d="M252 56Q249 63 252 75M340 56Q343 62 340 74"/></g>
+  <path d="M250 180V205M333 180V205" stroke="#e59b66" stroke-width="8" stroke-linecap="round"/>
+  <path d="M248 180V205M331 180V205" stroke="#ffedac" stroke-width="3" stroke-linecap="round"/>
+  <use xlink:href="#numbers" transform="translate(4 6)" fill="#cc6350" stroke="#ffe3a6" stroke-width="5"/>
+  <use xlink:href="#numbers" transform="translate(2 4)" fill="#e68140" stroke="#df7344" stroke-width="2"/>
+  <use xlink:href="#numbers" fill="url(#gold)" stroke="#fff8d0" stroke-width="4"/>
+  <path d="M217 101 245 78Q248 76 255 76M245 117V151M222 167H269M303 108C303 85 317 76 336 76M325 170 338 152M351 123Q365 114 362 101" fill="none" stroke="#ffffdb" stroke-width="4" stroke-linecap="round" opacity=".85"/>
+  <use xlink:href="#glint" x="264" y="90"/><use xlink:href="#glint" x="363" y="81"/>
+  <use xlink:href="#glint" transform="translate(316 136) scale(.73)"/>
+
+  <!-- Berries, chantilly and sugar pearls -->
+  <use xlink:href="#berry" transform="translate(121 227) rotate(-15) scale(.89)"/>
+  <use xlink:href="#berry" transform="translate(476 227) rotate(12) scale(.94)"/>
+  <use xlink:href="#cream" transform="translate(158 244) rotate(-9)"/>
+  <use xlink:href="#cream" transform="translate(443 244) rotate(6)"/>
+  <use xlink:href="#berry" transform="translate(199 258) rotate(-8) scale(1.08)"/>
+  <use xlink:href="#berry" transform="translate(402 258) rotate(9) scale(1.09)"/>
+  <use xlink:href="#cream" transform="translate(246 266) rotate(-5) scale(1.15)"/>
+  <use xlink:href="#cream" transform="translate(355 266) rotate(4) scale(1.15)"/>
+  <use xlink:href="#berry" transform="translate(299 269) rotate(3) scale(1.19)"/>
+  <use xlink:href="#blueberry" x="132" y="233"/><use xlink:href="#blueberry" x="220" y="253"/><use xlink:href="#blueberry" x="332" y="260"/><use xlink:href="#blueberry" x="431" y="242"/>
+  <use xlink:href="#star" transform="translate(166 228) rotate(18) scale(.51)"/>
+  <use xlink:href="#star" transform="translate(261 254) rotate(-13) scale(.62)"/>
+  <use xlink:href="#star" transform="translate(373 247) rotate(16) scale(.49)"/>
+  <use xlink:href="#ball" x="109" y="229"/><use xlink:href="#ball" x="184" y="258"/><use xlink:href="#ball" x="273" y="269"/><use xlink:href="#ball" x="353" y="267"/><use xlink:href="#ball" x="458" y="232"/>
+  <use xlink:href="#bead" x="178" y="252"/><use xlink:href="#bead" x="281" y="267"/><use xlink:href="#bead" x="418" y="256"/>
+  <use xlink:href="#glint" x="285" y="218"/><use xlink:href="#glint" x="458" y="207"/><use xlink:href="#glint" x="134" y="429"/><use xlink:href="#glint" x="374" y="454"/>
+</svg>

@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#141334">
+  <title>砂糖，19岁生日快乐！</title>
+  <link rel="icon" href="gift.svg">
+  <link rel="stylesheet" href="birthday.css">
+  <link rel="preload" href="stickers.svg" as="image">
+  <link rel="preload" href="stickers-day.svg" as="image">
+  <link rel="preload" href="stickers-night.svg" as="image">
+</head>
+<body data-scene="cover" data-chapter="0">
+  <div class="sky" aria-hidden="true">
+    <div class="tint teal"></div><div class="tint dusk"></div>
+    <div class="volume-rays"></div><div class="depth-fog"></div>
+    <canvas id="sky"></canvas>
+    <div class="meteor"></div><div class="meteor second"></div>
+    <div class="party" id="party"></div>
+    <div class="strings"></div>
+    <canvas id="celebration"></canvas>
+  </div>
+  <button class="music" id="musicBtn" type="button" aria-label="开启音乐" aria-pressed="false">
+    <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="currentColor">
+      <path d="M8 5 21 2v14a4.5 3.3-20 1 1-2-2.8V7L10 9.1V18a4.5 3.3-20 1 1-2-2.8Z"/>
+    </svg>
+    <span>音乐</span><i></i><i></i><i></i>
+  </button>
+  <audio id="birthdaySong" src="stay-by-your-side.m4a" preload="metadata" loop></audio>
+  <main>
+    <section class="scene" id="cover">
+      <div class="cover-inner">
+        <div class="script"><span>Happy Birthday</span></div>
+        <h1>砂糖，<em>19</em>岁生日快乐</h1>
+        <button type="button" class="present" id="openGift" aria-label="拆开生日礼物">
+          <span class="orbit"><b></b><b></b><b></b></span>
+          <span class="parcel">
+            <img width="400" height="340" src="gift.svg" alt="">
+          </span>
+          <span class="action">拆开生日礼物 <span class="arrow"></span></span>
+        </button>
+        <p class="tagline">一首歌 <b>✦</b> 一封信 <b>✦</b> 十九个愿望</p>
+      </div>
+    </section>
+    <section class="scene" id="birthday" hidden>
+      <div class="mail">
+        <div class="cake-intro">
+          <div class="script"><span>Make a wish</span></div>
+          <div class="cake" id="cakeFrame">
+            <img src="cake.svg" width="600" height="490" alt="草莓奶油蛋糕上，金色的数字 19 蜡烛亮着">
+            <span class="flame"></span><span class="flame"></span>
+          </div>
+        </div>
+        <div class="mail-right">
+          <article class="paper letter" aria-label="生日信">
+            <div class="stamp" aria-hidden="true"><span>19</span>✦</div>
+            <h2>砂糖，生日快乐！</h2>
+            <div id="letter"></div>
+            <div class="sign" data-sign></div>
+          </article>
+          <button class="action" id="beginWishes" type="button">打开十九个愿望 <span class="arrow"></span></button>
+        </div>
+      </div>
+    </section>
+    <section class="scene" id="wishes" aria-label="生日心愿" hidden>
+      <div class="wishes-inner">
+        <h2>十九岁，十九个愿望</h2>
+        <div class="constellation" id="wishStars" aria-label="愿望进度与回看"></div>
+        <p class="reading-note">每一张点亮一颗星，最后一颗留给你。</p>
+        <article class="paper postcard" aria-live="polite" aria-atomic="true">
+          <div class="post-top">
+            <span id="chapter"></span>
+            <span class="number"><span id="wishCount"></span> / 19</span>
+          </div>
+          <div id="wishCard">
+            <div class="wish-face">
+              <div class="art"><span class="sticker" id="wishSticker"></span></div>
+              <h3 id="wishTitle"></h3>
+              <p id="wishText"></p>
+            </div>
+            <div class="wish-back" aria-hidden="true"><i>✦</i><span>砂糖</span><span>19 WISHES</span></div>
+          </div>
+          <div class="trail" aria-hidden="true"><div id="wishTimer"></div></div>
+        </article>
+        <div class="reader">
+          <button id="prevWish" type="button"><span class="arrow back"></span> 上一张</button>
+          <button id="pauseWishes" type="button"><span></span><strong>暂停翻页</strong></button>
+          <button id="nextWish" type="button">下一张 <span class="arrow"></span></button>
+        </div>
+      </div>
+    </section>
+    <section class="scene" id="wishMoment" hidden>
+      <div class="wish-inner">
+        <div class="script"><span>19 / 19</span></div>
+        <h2 id="lastTitle"></h2>
+        <p id="lastText"></p>
+        <div class="cake" id="lastCake">
+          <img src="cake.svg" width="600" height="490" alt="等待吹灭蜡烛的生日蛋糕">
+          <span class="flame"></span><span class="flame"></span>
+        </div>
+        <button class="action" id="blowCandles" type="button">许好啦，吹蜡烛 <span class="wind" aria-hidden="true">〰</span></button>
+        <button class="text-link" id="review" type="button">回看祝福</button>
+      </div>
+    </section>
+    <section class="scene" id="final" hidden>
+      <div class="final-inner">
+        <div class="crown" aria-hidden="true">✧ <b>✦</b> ✧</div>
+        <h2 id="ending"></h2>
+        <div class="sign" data-sign></div>
+        <div class="final-actions">
+          <button id="save" class="simple" type="button">留一张纪念卡</button>
+          <button id="replay" class="text-link" type="button">再拆一次礼物</button>
+        </div>
+      </div>
+    </section>
+    <section class="scene" id="souvenir" hidden>
+      <div class="souvenir-wrap">
+        <img id="keepsake" width="900" height="1320" alt="砂糖十九岁生日纪念卡" draggable="false">
+        <p id="saveHint" aria-live="polite">纪念卡已生成。手机上可长按图片保存，电脑可下载 PNG。</p>
+        <a id="downloadCard" class="simple" download="砂糖-19岁生日纪念卡.png" hidden>下载纪念卡 PNG</a>
+        <button id="return" class="simple" type="button">返回烟花夜空</button>
+      </div>
+    </section>
+  </main>
+  <script src="data.js"></script>
+  <script src="sky.js"></script>
+  <script src="birthday.js"></script>
+</body>
+</html>
