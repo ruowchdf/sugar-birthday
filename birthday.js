@@ -5,7 +5,11 @@
   const song = el("birthdaySong");
   const music = el("musicBtn");
   const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
-  let muted = false;
+  const simpleMode = () => reduce || document.documentElement.classList.contains("webview-lite") ||
+    document.documentElement.classList.contains("low-power") ||
+    document.documentElement.classList.contains("canvas-fallback");
+  let muted = true;
+  let cameraTimer = 0;
 
   function updateMusic() {
     const on = !song.paused;
@@ -53,14 +57,20 @@
     const destination = el(id);
     document.body.dataset.scene = id;
     document.body.classList.remove("camera-push");
-    void document.body.offsetWidth;
-    document.body.classList.add("camera-push");
-    setTimeout(() => document.body.classList.remove("camera-push"), reduce ? 20 : 680);
+    if (cameraTimer) { clearTimeout(cameraTimer); cameraTimer = 0; }
+    const simple = simpleMode();
+    if (!simple) {
+      void document.body.offsetWidth;
+      document.body.classList.add("camera-push");
+      cameraTimer = setTimeout(() => { document.body.classList.remove("camera-push"); cameraTimer = 0; }, 680);
+    }
     destination.hidden = false;
     destination.classList.remove("scene-entering");
-    void destination.offsetWidth;
-    destination.classList.add("scene-entering");
-    destination.addEventListener("animationend", () => destination.classList.remove("scene-entering"), {once:true});
+    if (!reduce) {
+      void destination.offsetWidth;
+      destination.classList.add("scene-entering");
+      destination.addEventListener("animationend", () => destination.classList.remove("scene-entering"), {once:true});
+    }
     window.scrollTo(0, 0);
     el(id).tabIndex = -1;
     el(id).focus({preventScroll:true});
@@ -82,7 +92,7 @@
       scene("birthday");
       gift.disabled = false;
       gift.closest(".cover-inner").classList.remove("opening");
-    }, reduce ? 0 : 880);
+    }, reduce ? 0 : simpleMode() ? 560 : 880);
   };
 
   const list = data.wishes;
@@ -222,7 +232,7 @@
     setTimeout(() => {
       scene("final");
       window.effects.fireworks();
-    }, reduce ? 0 : 720);
+    }, reduce ? 0 : simpleMode() ? 560 : 720);
   };
 
   el("replay").onclick = () => {
@@ -240,7 +250,10 @@
     const c = document.createElement("canvas");
     c.width = 900;
     c.height = 1320;
-    const g = c.getContext("2d");
+    let g = null;
+    try { g = c.getContext("2d"); } catch (_) { /* Use the vector card below. */ }
+    if (!g) return makeVectorCard();
+    try {
     const bg = g.createLinearGradient(0,0,200,1320);
     bg.addColorStop(0,"#161637");
     bg.addColorStop(.5,"#543365");
@@ -271,6 +284,17 @@
     line(1081,"明天也能接着做。","34px sans-serif","#fff8fb");
     line(1202,data.signature,"italic 46px Georgia,serif","#ffcfde");
     return c.toDataURL("image/png");
+    } catch (_) {
+      return makeVectorCard();
+    }
+  }
+  function makeVectorCard() {
+    const xml = value => String(value).replace(/[&<>"']/g, char => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&apos;"}[char]));
+    const stars = [[104,118],[770,132],[177,270],[702,323],[98,514],[786,585],[163,774],[728,896],[116,1078],[790,1154],[294,102],[567,204],[343,1190]]
+      .map(([x,y],i)=>`<circle cx="${x}" cy="${y}" r="${i%3===0?3:2}" fill="${i%3===0?"#f8d096":"#fff5e7"}" opacity=".78"/>`).join("");
+    const signature = xml(data.signature);
+    const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1320" viewBox="0 0 900 1320"><defs><linearGradient id="bg" x1="0" y1="0" x2=".3" y2="1"><stop stop-color="#161637"/><stop offset=".52" stop-color="#543365"/><stop offset="1" stop-color="#161431"/></linearGradient><linearGradient id="cake" x2="0" y2="1"><stop stop-color="#fff4e7"/><stop offset="1" stop-color="#eac2cc"/></linearGradient></defs><rect width="900" height="1320" fill="url(#bg)"/><rect x="29" y="29" width="842" height="1262" fill="none" stroke="#edd4a6" stroke-opacity=".65" stroke-width="2"/><rect x="39" y="39" width="822" height="1242" fill="none" stroke="#edd4a6" stroke-opacity=".3"/>${stars}<g text-anchor="middle" font-family="serif"><text x="450" y="169" fill="#fedfae" font-size="49" font-style="italic">Happy Birthday</text><text x="450" y="295" fill="#fff5e6" font-size="59">砂糖，19岁生日快乐</text><ellipse cx="450" cy="851" rx="300" ry="35" fill="#0b0a1c" opacity=".38"/><path d="M220 730 Q450 706 680 730 L654 875 Q450 904 246 875Z" fill="url(#cake)" stroke="#fff7ee" stroke-width="5"/><path d="M246 875 Q450 905 654 875 L630 982 Q450 1005 270 982Z" fill="#d8a5ba"/><path d="M270 982 Q450 1005 630 982 L612 1044 Q450 1063 288 1044Z" fill="#f4d8ce"/><path d="M220 730 Q245 700 270 730 T320 730 T370 730 T420 730 T470 730 T520 730 T570 730 T620 730 T680 730" fill="none" stroke="#fff8f2" stroke-width="17" stroke-linecap="round"/><path d="M420 725V650M480 725V650" stroke="#f7ddb0" stroke-width="9" stroke-linecap="round"/><path d="M420 642 C398 625 413 606 420 595 C429 609 442 625 420 642ZM480 642 C458 625 473 606 480 595 C489 609 502 625 480 642Z" fill="#ffd87e"/><text x="450" y="1120" fill="#fff8fb" font-size="34">愿喜欢的事，今天有空做，</text><text x="450" y="1176" fill="#fff8fb" font-size="34">明天也能接着做。</text><text x="450" y="1240" fill="#ffcfde" font-size="42" font-style="italic">${signature}</text></g></svg>`;
+    return "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg);
   }
   const saveHint = el("saveHint");
   const downloadCard = el("downloadCard");
@@ -279,8 +303,10 @@
       const image = makeCard();
       el("keepsake").src = image;
       downloadCard.href = image;
+      const vector = image.startsWith("data:image/svg+xml");
+      downloadCard.download = vector ? "砂糖-19岁生日纪念卡.svg" : "砂糖-19岁生日纪念卡.png";
       downloadCard.hidden = false;
-      saveHint.textContent = "纪念卡已经做好啦。手机上长按卡片图片选择保存；电脑可点下方按钮下载 PNG。";
+      saveHint.textContent = vector ? "轻量纪念卡已经做好啦。手机上长按图片保存；电脑可下载 SVG。" : "纪念卡已经做好啦。手机上长按卡片图片选择保存；电脑可点下方按钮下载 PNG。";
     } catch (error) {
       saveHint.textContent = "卡片预览暂时没生成，请再点一次试试。";
       console.error("纪念卡生成失败", error);

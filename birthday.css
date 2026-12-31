@@ -199,3 +199,64 @@ main{position:relative;z-index:1;overflow-x:clip}
 @media(max-width:680px){.present:before{top:55%;width:70%}.postcard{perspective:850px}.volume-rays{opacity:.13;filter:blur(32px)}.depth-fog{opacity:.25;filter:blur(34px)}.present:after{width:82vw}}
 @media(prefers-reduced-motion:reduce){.volume-rays,.depth-fog{animation:none;opacity:.1}.camera-push main{animation:none}.cover-inner.opening .present:after{animation:none;opacity:.28;transform:translate(-50%,-50%) scale(.9)}#wishCard.wish-card-flip{animation:none!important}.wish-back{display:none}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+/* QQ/WebView and compact-phone tier: stable background and 2D fallbacks. */
+html.webview-lite,html.webview-lite body{background-color:#151431}
+html.webview-lite body{background-image:radial-gradient(ellipse at 48% 2%,#302650 0,#201e40 40%,#141330 86%)}
+html.webview-lite .sky{background:radial-gradient(circle at 12% 16%,#f4e8ffb8 0 1px,transparent 2px),radial-gradient(circle at 29% 30%,#f9e2b6a8 0 1px,transparent 2px),radial-gradient(circle at 71% 13%,#f4e8ffbd 0 1px,transparent 2px),radial-gradient(circle at 88% 29%,#f4e8ff9c 0 1px,transparent 2px),radial-gradient(circle at 19% 68%,#f4e8ff9c 0 1px,transparent 2px),radial-gradient(circle at 39% 83%,#f9e2b69c 0 1px,transparent 2px),radial-gradient(circle at 78% 76%,#f4e8ffad 0 1px,transparent 2px),radial-gradient(ellipse at 50% 0,#292346 0,#171630 64%,#141330 100%)}
+html.webview-lite .sky:after{display:none}
+html.webview-lite .tint{filter:none;transform:none;will-change:auto;animation:none;opacity:.11}
+html.webview-lite .tint.dusk{opacity:.07}
+html.webview-lite .clouds,html.webview-lite .meteor,html.webview-lite .volume-rays,html.webview-lite .depth-fog,html.webview-lite .strings,html.webview-lite .party,html.webview-lite #sky,html.webview-lite #celebration{display:none!important}
+html.webview-lite .music{backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(28,24,50,.92)}
+html.webview-lite .scene,html.webview-lite .present,html.webview-lite .postcard,html.webview-lite #wishCard,html.webview-lite button,html.webview-lite .action{perspective:none;transform-style:flat}
+html.webview-lite .present:before,html.webview-lite .present:after,html.webview-lite .final-inner:before{filter:none;transform:none;mix-blend-mode:normal;animation:none}
+html.webview-lite .orbit{transform:none;opacity:.2}
+html.webview-lite .orbit b{animation:none}
+html.webview-lite .parcel,html.webview-lite .cake,html.webview-lite .sticker,html.webview-lite .flame{filter:none}
+html.webview-lite .flame{animation:none;opacity:.92}
+html.webview-lite .wish-face,html.webview-lite .wish-back{transform:none;backface-visibility:visible}
+html.webview-lite .wish-back{display:none}
+html.webview-lite .camera-push main{animation:none!important;transform:none!important}
+html.webview-lite #wishCard.wish-card-flip{animation:liteCardSwap .28s ease-out both!important}
+html.webview-lite .scene-entering{animation:liteSceneEnter .24s ease-out both}
+html.webview-lite .cover-inner.opening .parcel{animation:liteGiftOpen .55s ease-out both}
+html.webview-lite .cover-inner.opening .present:after{animation:liteGiftGlow .55s ease-out both}
+html.webview-lite .star-dot.active,html.webview-lite .star-dot.lit{transform:none}
+html.webview-lite .final-inner h2 span{animation:none}
+html.webview-lite .wish-inner .script,html.webview-lite .wish-inner .script.constellation-number,html.webview-lite .wish-inner .script.constellation-complete{transform:none;text-shadow:none;transition:none}
+html.webview-lite #final .final-inner:after{position:absolute;z-index:-1;top:50%;left:50%;width:min(92vw,520px);height:min(62vh,420px);border-radius:50%;background:radial-gradient(circle at 15% 27%,#fff4d9 0 1px,#ffdfa0 2px,transparent 4px),radial-gradient(circle at 24% 17%,#fff1d3 0 1px,#f4bfd4 2px,transparent 4px),radial-gradient(circle at 32% 32%,#fff3da 0 1px,#dbc7ff 2px,transparent 4px),radial-gradient(circle at 67% 20%,#fff3da 0 1px,#f2c7d9 2px,transparent 4px),radial-gradient(circle at 77% 31%,#fff4d9 0 1px,#ffe2a3 2px,transparent 4px),radial-gradient(circle at 86% 19%,#fff4d9 0 1px,#d6caff 2px,transparent 4px),radial-gradient(circle at 15% 27%,#f4dca71c 0 8%,transparent 9%),radial-gradient(circle at 77% 31%,#f4dca71c 0 9%,transparent 10%);content:"";pointer-events:none;transform:translate(-50%,-50%) scale(.58);opacity:0;animation:liteFirework 1.65s ease-out 3}
+html.webview-lite .tap-glint,html.webview-lite .touch-ripple{display:none}
+html.low-power .sky .tint{opacity:.06;filter:none;transform:none;will-change:auto;animation:none}
+html.low-power .clouds,html.low-power .meteor,html.low-power .volume-rays,html.low-power .depth-fog,html.low-power .strings,html.low-power .party,html.low-power #sky,html.low-power #celebration,html.canvas-fallback .clouds,html.canvas-fallback .meteor,html.canvas-fallback .volume-rays,html.canvas-fallback .depth-fog,html.canvas-fallback .strings,html.canvas-fallback .party,html.canvas-fallback #sky,html.canvas-fallback #celebration{display:none!important}
+html.low-power .music,html.canvas-fallback .music{backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(28,24,50,.92)}
+html.low-power .scene,html.low-power .present,html.low-power .postcard,html.low-power #wishCard,html.low-power button,html.low-power .action,html.canvas-fallback .scene,html.canvas-fallback .present,html.canvas-fallback .postcard,html.canvas-fallback #wishCard,html.canvas-fallback button,html.canvas-fallback .action{perspective:none;transform-style:flat}
+html.low-power .present:before,html.low-power .present:after,html.low-power .final-inner:before,html.canvas-fallback .present:before,html.canvas-fallback .present:after,html.canvas-fallback .final-inner:before{filter:none;transform:none;mix-blend-mode:normal;animation:none}
+html.low-power .parcel,html.low-power .cake,html.low-power .sticker,html.low-power .flame,html.canvas-fallback .parcel,html.canvas-fallback .cake,html.canvas-fallback .sticker,html.canvas-fallback .flame{filter:none}
+html.low-power .wish-face,html.low-power .wish-back,html.canvas-fallback .wish-face,html.canvas-fallback .wish-back{transform:none;backface-visibility:visible}
+html.low-power .wish-back,html.canvas-fallback .wish-back{display:none}
+html.low-power .final-inner h2 span,html.canvas-fallback .final-inner h2 span{animation:none}
+html.low-power .wish-inner .script,html.low-power .wish-inner .script.constellation-number,html.low-power .wish-inner .script.constellation-complete,html.canvas-fallback .wish-inner .script,html.canvas-fallback .wish-inner .script.constellation-number,html.canvas-fallback .wish-inner .script.constellation-complete{transform:none;text-shadow:none;transition:none}
+html.low-power #final .final-inner:after,html.canvas-fallback #final .final-inner:after{position:absolute;z-index:-1;top:50%;left:50%;width:min(92vw,520px);height:min(62vh,420px);border-radius:50%;background:radial-gradient(circle at 15% 27%,#fff4d9 0 1px,#ffdfa0 2px,transparent 4px),radial-gradient(circle at 24% 17%,#fff1d3 0 1px,#f4bfd4 2px,transparent 4px),radial-gradient(circle at 32% 32%,#fff3da 0 1px,#dbc7ff 2px,transparent 4px),radial-gradient(circle at 67% 20%,#fff3da 0 1px,#f2c7d9 2px,transparent 4px),radial-gradient(circle at 77% 31%,#fff4d9 0 1px,#ffe2a3 2px,transparent 4px),radial-gradient(circle at 86% 19%,#fff4d9 0 1px,#d6caff 2px,transparent 4px),radial-gradient(circle at 15% 27%,#f4dca71c 0 8%,transparent 9%),radial-gradient(circle at 77% 31%,#f4dca71c 0 9%,transparent 10%);content:"";pointer-events:none;transform:translate(-50%,-50%) scale(.58);opacity:0;animation:liteFirework 1.65s ease-out 3}
+html.low-power .orbit,html.low-power .meteor,html.low-power .strings{display:none!important}
+html.low-power .camera-push main{animation:none!important;transform:none!important}
+html.low-power .cover-inner.opening .parcel{animation:liteGiftOpen .4s ease-out both}
+html.low-power .scene-entering{animation:liteSceneEnter .16s ease-out both}
+html.low-power #wishCard.wish-card-flip{animation:liteCardSwap .18s ease-out both!important}
+html.canvas-fallback,html.canvas-fallback body{background-color:#151431}
+html.canvas-fallback body{background-image:radial-gradient(ellipse at 48% 2%,#302650 0,#201e40 40%,#141330 86%)}
+html.canvas-fallback .sky{background:radial-gradient(circle at 12% 16%,#f4e8ffb8 0 1px,transparent 2px),radial-gradient(circle at 29% 30%,#f9e2b6a8 0 1px,transparent 2px),radial-gradient(circle at 71% 13%,#f4e8ffbd 0 1px,transparent 2px),radial-gradient(circle at 88% 29%,#f4e8ff9c 0 1px,transparent 2px),radial-gradient(circle at 19% 68%,#f4e8ff9c 0 1px,transparent 2px),radial-gradient(circle at 39% 83%,#f9e2b69c 0 1px,transparent 2px),radial-gradient(circle at 78% 76%,#f4e8ffad 0 1px,transparent 2px),radial-gradient(ellipse at 50% 0,#292346 0,#171630 64%,#141330 100%)}
+html.canvas-fallback .sky:after{display:none}
+html.canvas-fallback .tint{filter:none;transform:none;will-change:auto;animation:none;opacity:.09}
+html.canvas-fallback .scene-entering{animation:liteSceneEnter .18s ease-out both}
+html.canvas-fallback .cover-inner.opening .parcel{animation:liteGiftOpen .45s ease-out both}
+html.canvas-fallback .cover-inner.opening .present:after{animation:liteGiftGlow .5s ease-out both}
+html.canvas-fallback .camera-push main{animation:none!important;transform:none!important}
+html.canvas-fallback #wishCard.wish-card-flip{animation:liteCardSwap .2s ease-out both!important}
+html.canvas-fallback .star-dot.active,html.canvas-fallback .star-dot.lit{transform:none}
+@keyframes liteGiftOpen{0%{transform:translateY(0) scale(1)}45%{transform:translateY(-8px) scale(1.035)}100%{transform:translateY(0) scale(1.01)}}
+@keyframes liteGiftGlow{0%{opacity:0;transform:translate(-50%,-50%) scale(.45)}45%{opacity:.65}100%{opacity:0;transform:translate(-50%,-50%) scale(1.3)}}
+@keyframes liteCardSwap{0%{opacity:.45;transform:translateY(5px)}100%{opacity:1;transform:none}}
+@keyframes liteSceneEnter{0%{opacity:.7;transform:translateY(5px)}100%{opacity:1;transform:none}}
+@keyframes liteFirework{0%{opacity:0;transform:translate(-50%,-50%) scale(.58)}18%{opacity:.72}68%{opacity:.52;transform:translate(-50%,-50%) scale(1)}100%{opacity:0;transform:translate(-50%,-50%) scale(1.08)}}
+html.low-power,html.low-power body{scroll-behavior:auto}

@@ -4,6 +4,19 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="theme-color" content="#141334">
+  <script>
+    (() => {
+      const ua = navigator.userAgent || "";
+      const root = document.documentElement;
+      const qq = /(?:MQQBrowser|QQBrowser|QQ\/|V1_AND_SQ|V1_IPH_SQ)/i.test(ua);
+      const mobile = matchMedia("(max-width: 680px)").matches || matchMedia("(pointer: coarse)").matches;
+      const lowPower = (navigator.hardwareConcurrency && navigator.hardwareConcurrency <= 4) ||
+        (navigator.deviceMemory && navigator.deviceMemory <= 4);
+      if (qq || mobile) root.classList.add("webview-lite");
+      if (qq) root.classList.add("qq-safe");
+      if (lowPower) root.classList.add("low-power");
+    })();
+  </script>
   <title>砂糖，19岁生日快乐！</title>
   <link rel="icon" href="gift.svg">
   <link rel="stylesheet" href="birthday.css">
