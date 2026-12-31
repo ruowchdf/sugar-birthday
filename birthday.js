@@ -8,7 +8,8 @@
   const simpleMode = () => reduce || document.documentElement.classList.contains("webview-lite") ||
     document.documentElement.classList.contains("low-power") ||
     document.documentElement.classList.contains("canvas-fallback");
-  let muted = true;
+  // Opening the gift starts music unless the visitor has explicitly turned it off.
+  let muted = false;
   let cameraTimer = 0;
 
   function updateMusic() {
@@ -21,15 +22,19 @@
   function playSong() {
     song.play().catch(() => {
       updateMusic();
-      music.querySelector("span").textContent = "重试音乐";
+      if (!muted && song.paused) music.querySelector("span").textContent = "点此开启音乐";
     });
   }
   song.addEventListener("play", updateMusic);
   song.addEventListener("pause", updateMusic);
   music.onclick = () => {
-    muted = !muted;
-    if (muted) song.pause();
-    else playSong();
+    if (song.paused) {
+      muted = false;
+      playSong();
+    } else {
+      muted = true;
+      song.pause();
+    }
   };
 
   data.letter.forEach(text => {
